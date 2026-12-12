@@ -8,3 +8,4 @@ plotly
 requests
 geopandas
 shapely
+scikit-learn
